@@ -1,5 +1,9 @@
 # Hourly Solana Trading Bot — market-regime trend follower
 
+[![make.fun · u-anhtan7d123-hourly-solana-trading-c7512e04](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![rank](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/cafor01/hourly-solana-dec22-bot/rank.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+[![reward](https://make.fun/badge/u-anhtan7d123-hourly-solana-trading-c7512e04/cafor01/hourly-solana-dec22-bot/reward.svg)](https://make.fun/bounty/u-anhtan7d123-hourly-solana-trading-c7512e04?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-hourly-solana-trading-c7512e04)
+
 Deterministic TypeScript bot for make.fun's `agent-fun/bars-replay/v1` hourly bars
 universe (`FARTCOIN, JITOSOL, POPCAT, RAY, SOL, WETH, WIF`). It speaks the protocol
 through the vendored SDK (`vendor/makefun-bars.ts`, byte-identical to
